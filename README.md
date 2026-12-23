@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="VAELORA on three phone screens: Home, Living trail in Arabic, and Where to go" width="100%"></p>
+<p align="center"><img src="assets/hero.png" alt="VAELORA on three phone screens: Home, Living trail, and Where to go in Arabic" width="100%"></p>
 
 # VAELORA
 
@@ -18,14 +18,15 @@
 - **Add to calendar:** the window as a calendar file. The app itself sends no notifications.
 - **Take along:** water, a cap, a warm layer, a rain jacket, a dust mask or a light, worked out from the window's weather.
 - **30 curated places and trails** in 10 governorates, with maps and elevation profiles.
-- **GPS tracking**, a recap, GPX export and share cards. The route stays on the phone.
+- **GPS tracking**, a recap, GPX export and share cards. The route stays on the phone, and when no position comes through, the screen says what would help.
 - **Ask VAELORA**, an assistant that answers from the app's own forecast and place data only.
-- **Live Sky design:** every screen wears the sky of the moment (dawn, day, gold, dusk, night, dust, rain). The app opens on its icon's tile, which then wakes into the current sky.
+- **Few words:** a screen answers one question, a place appears once, and the notes behind the figures sit in one closed row.
+- **Live Sky design:** plans, places and recordings wear the sky of the moment (dawn, day, gold, dusk, night, dust, rain), over a colour for each screen: violet for Home, blue for Explore, teal for the map. The app opens on its icon's tile, which then wakes into the current sky.
 
 ## Screens
 | Now | Where to go | Where to go from Zarqa, in Arabic |
 |---|---|---|
-| <img src="assets/home-now-en.png" width="260" alt="Home in Aqaba: good to go now, the workout length, the weather and what to take along"> | <img src="assets/where-to-go-en.png" width="260" alt="Where to go from Central Amman: the nearest place at 0.6 km scores 50, the best today at 4.9 km scores 80"> | <img src="assets/where-to-go-ar.png" width="260" alt="Where to go in Arabic from Zarqa: the search widened to 25 km"> |
+| <img src="assets/home-now-en.png" width="260" alt="Home in Aqaba: good to go now, the workout length, the weather and how much water to take"> | <img src="assets/where-to-go-en.png" width="260" alt="Where to go from Central Amman: the nearest place at 0.6 km scores 50, the best one now at 4.9 km scores 80"> | <img src="assets/where-to-go-ar.png" width="260" alt="Where to go in Arabic from Zarqa: the nearest place is 21 km away and the best 22 km"> |
 
 | Living trail, last sun | Living trail, afternoon | A trail |
 |---|---|---|
@@ -35,11 +36,11 @@
 
 | Later, in Arabic | A dusty day | Night |
 |---|---|---|
-| <img src="assets/home-later-ar.png" width="260" alt="Arabic Home in Aqaba: the best window starts at 19:00, and at 21:00 for running"> | <img src="assets/home-dust-en.png" width="260" alt="Home in Central Amman under light dust: the best window starts at 10:00"> | <img src="assets/home-night-en.png" width="260" alt="Home at night in dark theme"> |
+| <img src="assets/home-later-ar.png" width="260" alt="Arabic Home in Aqaba: the best window starts at 19:00, and at 21:00 for running"> | <img src="assets/home-dust-en.png" width="260" alt="Home in Central Amman under light dust: fair until 09:40, with a warm layer and a mask to take along"> | <img src="assets/home-night-en.png" width="260" alt="Home in Aqaba at night, in dark theme: good until 20:10"> |
 
 | My usual time | Explore | Map, in Arabic |
 |---|---|---|
-| <img src="assets/usual-time-en.png" width="260" alt="Plan preferences with After work chosen"> | <img src="assets/explore-en.png" width="260" alt="Explore: places near Central Amman by score, with the ones that suit running marked"> | <img src="assets/map-ar.png" width="260" alt="Arabic map of places near Central Amman"> |
+| <img src="assets/usual-time-en.png" width="260" alt="Plan preferences with After work chosen"> | <img src="assets/explore-en.png" width="260" alt="Explore: the three nearest places around Central Amman, then filters for all 30"> | <img src="assets/map-ar.png" width="260" alt="Arabic map of places near Central Amman, in dark theme"> |
 
 | Recap | Share card | Opening the installed app |
 |---|---|---|
@@ -71,6 +72,7 @@ Next.js 16, React 19 and TypeScript; an installable PWA with RTL Arabic; Open-Me
 - **وين تطلع؟** أقرب مكان إلك وأحسن مكان، جنب بعض، مع المسافة والوقت والمؤشر. وإذا ما في أماكن كفاية حواليك، البحث بيوسع لحاله لحد 50 كم.
 - **المسار الحي:** خمس مسارات قصيرة على تضاريسها الحقيقية ثلاثية الأبعاد، تحت شمس أي ساعة، ومعها متى تنطلق لتوصل أعلى نقطة قبل ما تغيب عنها الشمس.
 - **تمرين واحد:** ما في داعي تختار مشي أو جري قبل ما تبدأ. التطبيق بيعرفها من سرعتك، وبتقدر تصححها بعدين.
+- **كلام قليل:** كل شاشة بتجاوب على سؤال واحد، والتفاصيل بسطر مسكّر بتفتحه لما بدك.
 - **خصوصيتك:** ما في حسابات، ومساراتك وصورك بتضل على جهازك.
 
 > الكود المصدري خاص، وهاد المستودع للعرض بس. جميع الحقوق محفوظة.
