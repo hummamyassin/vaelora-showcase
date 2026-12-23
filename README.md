@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="VAELORA on three phone screens" width="100%"></p>
+<p align="center"><img src="assets/hero.png" alt="VAELORA on three phone screens: Home, Living trail in Arabic, and Where to go" width="100%"></p>
 
 # VAELORA
 
@@ -10,36 +10,50 @@
 
 ## What it does
 - **A score for every hour** from temperature, feels-like, wind, rain, UV, dust and air quality, and complete 30, 60 and 90-minute outing windows.
+- **Where to go:** the nearest place and the best one, side by side, with distance, time and score. When there is little nearby, the search widens by itself up to 50 km and says how far it looked.
+- **Living trail:** five short trails on their real terrain in 3D, under the sun of any hour. It shows which parts are in the sun or in shade, and when to set off to reach the highest point before the sun leaves it.
+- **One workout:** no choosing between walking and running before you start. The app reads it from the recorded speed, and you can correct it afterwards.
 - **The sun through the day:** the sun's real height for the place, with sunrise, sunset and the best window drawn along it.
 - **My usual time:** before work, after work or a weekend morning, so suggestions only fall inside the times you're free. In Ramadan, iftar sets the times instead.
 - **Add to calendar:** the window as a calendar file. The app itself sends no notifications.
 - **Take along:** water, a cap, a warm layer, a rain jacket, a dust mask or a light, worked out from the window's weather.
 - **30 curated places and trails** in 10 governorates, with maps and elevation profiles.
-- **GPS tracking** of walks and runs, a recap, GPX export and share cards. The route stays on the phone.
+- **GPS tracking**, a recap, GPX export and share cards. The route stays on the phone.
 - **Ask VAELORA**, an assistant that answers from the app's own forecast and place data only.
 - **Live Sky design:** every screen wears the sky of the moment (dawn, day, gold, dusk, night, dust, rain). The app opens on its icon's tile, which then wakes into the current sky.
 
 ## Screens
-| Now | Later, in Arabic | A dusty day |
+| Now | Where to go | Where to go from Zarqa, in Arabic |
 |---|---|---|
-| <img src="assets/home-now-en.png" width="260"> | <img src="assets/home-later-ar.png" width="260"> | <img src="assets/home-dust-en.png" width="260"> |
+| <img src="assets/home-now-en.png" width="260" alt="Home in Aqaba: good to go now, the workout length, the weather and what to take along"> | <img src="assets/where-to-go-en.png" width="260" alt="Where to go from Central Amman: the nearest place at 0.6 km scores 50, the best today at 4.9 km scores 80"> | <img src="assets/where-to-go-ar.png" width="260" alt="Where to go in Arabic from Zarqa: the search widened to 25 km"> |
 
-| Night | My usual time | Explore |
+| Living trail, last sun | Living trail, afternoon | A trail |
 |---|---|---|
-| <img src="assets/home-night-en.png" width="260"> | <img src="assets/usual-time-en.png" width="260"> | <img src="assets/explore-en.png" width="260"> |
+| <img src="assets/living-trail-ar.png" width="260" alt="The Rummana trail in Dana at 17:31, part of it in shade, with the times to set off and arrive"> | <img src="assets/living-trail-en.png" width="260" alt="The Ibex Trail in Mujib at 15:09, the whole trail in the sun"> | <img src="assets/trail-en.png" width="260" alt="Shaq al-Reesh Trail in Dana: distance, time, climb, difficulty and the Living trail card"> |
 
-| Map (Arabic) | Trail | Recap |
+<p align="center"><img src="assets/living-trail-desktop.png" width="800" alt="Living trail on a desktop: Shaq al-Reesh in Dana just before its last sun"></p>
+
+| Later, in Arabic | A dusty day | Night |
 |---|---|---|
-| <img src="assets/map-ar.png" width="260"> | <img src="assets/trail-en.png" width="260"> | <img src="assets/recap-en.png" width="260"> |
+| <img src="assets/home-later-ar.png" width="260" alt="Arabic Home in Aqaba: the best window starts at 19:00, and at 21:00 for running"> | <img src="assets/home-dust-en.png" width="260" alt="Home in Central Amman under light dust: the best window starts at 10:00"> | <img src="assets/home-night-en.png" width="260" alt="Home at night in dark theme"> |
 
-| Opening the installed app | The sun | Share card |
+| My usual time | Explore | Map, in Arabic |
 |---|---|---|
-| <img src="assets/opening.gif" width="240"> | <img src="assets/sun-en.png" width="300"><br><img src="assets/sun-ar.png" width="300"> | <img src="assets/share-ar.png" width="240"> |
+| <img src="assets/usual-time-en.png" width="260" alt="Plan preferences with After work chosen"> | <img src="assets/explore-en.png" width="260" alt="Explore: places near Central Amman by score, with the ones that suit running marked"> | <img src="assets/map-ar.png" width="260" alt="Arabic map of places near Central Amman"> |
 
-The Home, Explore and map screens use the real Open-Meteo forecast for Amman and Aqaba in December 2026. The trail, recap and share card come from a test walk.
+| Recap | Share card | Opening the installed app |
+|---|---|---|
+| <img src="assets/recap-en.png" width="260" alt="Recap of a walk read from its speed, with a switch to change it to running"> | <img src="assets/share-ar.png" width="240" alt="Arabic share card with the route hidden for privacy"> | <img src="assets/opening.gif" width="240" alt="The app opens on its icon, which wakes into the current sky"> |
+
+| The sun, morning | The sun, dusk |
+|---|---|
+| <img src="assets/sun-en.png" width="380" alt="The day's sun with sunrise, sunset and the best window"> | <img src="assets/sun-ar.png" width="380" alt="The same card in Arabic, near sunset"> |
+
+The Home, Where to go, Explore, map and trail screens use the real Open-Meteo forecast for December 2026. The recap and the share card come from a simulated walk.
 
 ## Privacy
 - No accounts. Routes, history and photos stay on the device.
+- Your exact position stays on the phone. VAELORA's server only sees an area of about 2 km, for the forecast.
 - Raw GPS, routes and history are never sent to the AI provider.
 - Weather wording says "good", "favourable" or "less suitable", never "safe".
 
@@ -53,5 +67,10 @@ Next.js 16, React 19 and TypeScript; an installable PWA with RTL Arabic; Open-Me
 **اعرف متى تنطلق.** تطبيق ويب بالعربي والإنجليزي لتخطيط المشي والجري والهايكنج بكل الأردن. بيقرأ توقعات الطقس ساعة بساعة وبيعطيك أحسن وقت لطلعة 30 أو 60 أو 90 دقيقة، وألوانه بتمشي مع السما الحقيقية فوق الأردن.
 
 **التطبيق:** https://vaelora-chi.vercel.app
+
+- **وين تطلع؟** أقرب مكان إلك وأحسن مكان، جنب بعض، مع المسافة والوقت والمؤشر. وإذا ما في أماكن كفاية حواليك، البحث بيوسع لحاله لحد 50 كم.
+- **المسار الحي:** خمس مسارات قصيرة على تضاريسها الحقيقية ثلاثية الأبعاد، تحت شمس أي ساعة، ومعها متى تنطلق لتوصل أعلى نقطة قبل ما تغيب عنها الشمس.
+- **تمرين واحد:** ما في داعي تختار مشي أو جري قبل ما تبدأ. التطبيق بيعرفها من سرعتك، وبتقدر تصححها بعدين.
+- **خصوصيتك:** ما في حسابات، ومساراتك وصورك بتضل على جهازك.
 
 > الكود المصدري خاص، وهاد المستودع للعرض بس. جميع الحقوق محفوظة.
